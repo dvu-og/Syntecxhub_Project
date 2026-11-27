@@ -2,7 +2,7 @@
 
 A responsive personal portfolio website for a QA tester, built as Project 2 of the Syntecxhub UI/UX Design internship.
 
-**Live site:** https://dvu-og.github.io/Syntecxhub_Design_Portfolio_Website
+**Live site:** https://dvu-og.github.io/Syntecxhub_Project/
 
 ## About the project
 
